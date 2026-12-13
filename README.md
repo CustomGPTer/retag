@@ -12,6 +12,33 @@
 
 Retag shows the details hidden inside a photo, such as where and when it was taken and on which phone, and lets you change them or take them out before you share.
 
+### Seeing
+
+- **Every detail in plain words:** Location, dates, phone, lens, exposure, captions, author and keywords.
+- **Photo map:** Where your photos were taken, as photos on an OpenStreetMap map. Pick folders to show only theirs.
+- **Compare:** Two photos side by side, with only the differences if you like.
+- **Privacy scan:** Lists every photo on the phone that carries a location, names or serial numbers.
+
+### Removing
+
+- **Safe to share:** One tap removes everything personal.
+- **Your choice:** Remove everything, location only, device only, dates only, or your own preset.
+- **Bulk clean:** Clean, edit, rename and export many photos in one go.
+- **The picture untouched:** Only the details change; the image is not re-saved.
+
+### Changing
+
+- **Edit anything:** Dates, camera, lens, exposure, captions, author and keywords.
+- **Set a location:** Drag a pin on a map, or set it by search, by coordinates or from saved places.
+- **Fix dates:** Shift them, set them from the file name, or match the file date.
+- **Phone profiles:** Forty built in, plus your own, and templates to copy between photos.
+
+### Formats
+
+- **Ten formats:** JPEG, PNG, WebP, HEIC, AVIF, TIFF, GIF, DNG, PSD and JPEG XL.
+- **HEIC to JPEG:** Make JPEG copies that keep the details, leaving the originals alone.
+- **New-version notice:** Retag tells you when a newer version is out.
+
 ## Download the Retag APK
 
 - **Official download:** [torusapps.com/retag](https://torusapps.com/retag/), with the app's screens, release notes and privacy X-ray.
